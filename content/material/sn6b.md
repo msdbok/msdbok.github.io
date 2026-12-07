@@ -73,7 +73,8 @@ intervention {% cite brooks_mythical_1995 %}.
 
 **Earned value is the budget of the work actually finished.** It uses three numbers, in money or in
 person-hours. **Planned value** (PV) is the budget of the work scheduled by now, **earned value**
-(EV) the budget of the work finished by now, and **actual cost** (AC) what the finished work cost
+(EV) the budget of the work finished by now, and **actual cost** (AC) is the cost incurred for work performed to date,
+including work still in progress
 {% cite humphreys__associates_basic_2012 %}. SPI = EV / PV reads schedule; CPI = EV / AC reads cost;
 below 1.0 is worse than plan. A task planned at 10 hours that took 14 earns 10.
 
