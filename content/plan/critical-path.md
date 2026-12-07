@@ -41,7 +41,7 @@ The passes give each task its float, in weeks:
 | C. Set up EU data centre | 1 | 0 | One spare week, shared with D |
 | D. Cloud sync | 1 | 1 | The week is D's only if C finishes on time |
 | E. Citation styles | 4 | **0** | Dana may slip four weeks, but every week she takes is F's |
-| F. Accessibility review | 4 | **4** | The reviewer's four weeks are his alone |
+| F. Accessibility review | 4 | **4** | F can slip four weeks if E finishes on time |
 
 The critical path is A–B–G, nine weeks. For example, the vendor's PDF engine arriving a week late moves
 go-live by a week; setting up the data centre a week late moves nothing, but leaves cloud sync no margin.
@@ -59,10 +59,10 @@ Kelley and Walker defined four kinds of float {% cite kelley1959cpm %}; managers
 Total float belongs to the path: *"Slack is not additive along a path; it must be shared by all
 activities on the path"* {% cite noauthor_scheduling_nodate %}; the first task to spend it takes it from
 the ones after. So **free float is the one for task-level decisions**: a developer can spend it without
-disturbing anyone. Quill's E and F show the same four weeks of total float, yet only F's are its own.
+disturbing anyone. Quill's E and F show the same four weeks of total float, and each week E slips reduces F's remaining margin by one week.
 Before telling someone they have float, say which kind.
 
-![Quill's tasks E and F on a week axis, each with four weeks of total float: E's free float is zero, because every week E takes comes out of F's, while F's four weeks are its own](float-bars.svg)
+![Quill's tasks E and F on a week axis, each with four weeks of total float: E's free float is zero, because every week E takes comes out of F's, while F has four weeks of free float if E finishes on time](float-bars.svg)
 
 ## 5. Near-critical paths
 
