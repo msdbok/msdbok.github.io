@@ -17,8 +17,8 @@ and the actual spend, it shows how much of the planned work is done and what tha
 Earned value management tracks three curves, in money or in person-hours, the unit a software team
 plans in {% cite anbari2003evm humphreys__associates_basic_2012 pressman2010tracking %}. **Planned value** (PV, or
 BCWS) is the budget of the work scheduled to be done by now. **Earned value** (EV, or BCWP) is the
-budget of the work actually finished by now. **Actual cost** (AC, or ACWP) is what the finished work
-cost.
+budget of the work actually finished by now. **Actual cost** (AC, or ACWP) is the cost incurred for work performed
+to date, including work still in progress.
 
 | Measure | Formula | Below the line means |
 |---|---|---|
