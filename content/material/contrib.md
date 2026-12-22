@@ -18,6 +18,9 @@ read and verified, and what changed as a result. A good one can serve the next c
   distinction between continuous delivery, continuous deployment and release to the
   release-planning material. Handbook page:
   [Continuous delivery and release cadence](../plan/release/continuous-delivery.html).
+- [PAEI and Belbin in software teams](contrib_paei.html) by Danil Nikitin, Fall 2026. Compares
+  Adizes's PAEI with Belbin's team roles and appraises the evidence behind PAEI. Handbook page:
+  [Team Roles](../people/teams/roles.html).
 
 ---
 

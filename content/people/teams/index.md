@@ -61,6 +61,7 @@ score is normalised, so do not quote it as a percentage.
 | [Team Performance](performance.html) | Does a team beat its members working alone? | Steiner; Lindsjørn |
 | [Psychological Safety](safety.html) | What a safe team does more of, and how to produce it | Alami; Buvik |
 | [Formation](formation.html) | What to settle before the work starts, and how a team develops | Thompson; Tuckman |
+| [Team Roles](roles.html) | Which contributions a team needs, and whether balancing them helps | Belbin; Adizes |
 | [Motivation](motivation.html) | What makes engineers want to do the work | Herzberg; Beecham |
 | [Social Loafing](loafing.html) | Why effort per person falls as a team grows | Ringelmann |
 
