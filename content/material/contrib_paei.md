@@ -1,11 +1,36 @@
 ---
-parent: Personality
-title: PAEI in Software Teams
-nav_order: 8
+parent: Student Contributions
+title: "PAEI and Belbin in software teams (D. Nikitin)"
+nav_order: 2
 layout: default
+page_type: contribution   # a student's original note, published as written
 ---
 
 # Adizes' PAEI in Modern Software Teams: Comparing PAEI with Belbin's Team Roles
+
+*A comparative analysis contributed to MSDBOK as a pull request.*
+Danil Nikitin · MSD student, Innopolis University · 25 October 2026
+
+{: .note }
+**About this page.** This is a student's literature contribution, published as submitted apart from
+layout, and kept with its original pull request. The teaching content drawn from it is on the
+handbook page [Team Roles](../people/teams/roles.md). **Editor's check, 22 December 2026:** every DOI
+resolves as cited, and the figures from Kordova and Hirschprung, Shaimerdenova and Zhetpisbayeva,
+Adizes et al. and the Scrum Guide were re-checked against the source texts. Six points need
+correcting. (1) "We found no peer-reviewed study of PAEI in software development teams": Kolesnikova
+and Lukianov {% cite kolesnikova2021scrum %} map PAEI onto the Scrum Master and Product Owner,
+though only through a survey of how 36 practitioners see the roles. They agree with this page that the
+Product Owner is the E. (2) "Neither model has shown that role composition predicts software team
+performance" is too strong for Belbin. In a student experiment, teams with one Shaper solved programming
+problems in about three quarters of the time {% cite henry1999belbin %}, although tests of overall
+role balance have mostly found nothing {% cite batenburg2013belbin %}. (3) Soomro et al. found no link
+between personality and team *climate*; for performance the evidence is thin rather than absent. The
+same slip was on the handbook's MBTI page and has been fixed there. (4) The 1976 article names the
+styles loner, bureaucrat, crisis maker, superfollower and deadwood, codes them `PXXX` to `XXXX`, and has
+no effective–efficient grid or "mutual trust and respect"; these can only come from the 2004 book,
+which the editor has not checked.
+(5) The Specialist role was added in 1993 {% cite aritzeta2007belbin %}, and a balanced team is Belbin's
+hypothesis rather than a finding. (6) The Adizes et al. 2017 entry gave only the first page.
 
 ## Abstract
 
@@ -117,10 +142,10 @@ observational research on management teams {% cite belbin1981teams %}.
 
 ### Detailed Analysis
 
-#### Dimension 1: Fit with a modern team structure
+### Dimension 1: Fit with a modern team structure
 
 **PAEI:** the four roles map reasonably onto the three accountabilities of the 2020 Scrum Guide
-{% cite schwaber2020scrum %}. The mapping below is this page's interpretation, not a claim made by
+{% cite schwaber2020scrumguide %}. The mapping below is this page's interpretation, not a claim made by
 Adizes or by the Scrum Guide:
 
 | Role | Where it lives in a Scrum team | Where tooling carries part of it |
@@ -133,7 +158,7 @@ Adizes or by the Scrum Guide:
 The fit matters because of Adizes's central claim: a unit fails when a role is missing, not when a
 person is imperfect. Scrum makes the same move by defining accountabilities rather than personality
 requirements, and it asks a *self-managing* team to decide internally who does what
-{% cite schwaber2020scrum %}. PAEI therefore works better as a checklist of functions than as a
+{% cite schwaber2020scrumguide %}. PAEI therefore works better as a checklist of functions than as a
 label for individuals.
 
 **Belbin:** describes behaviour in team work, so it says little about who owns the backlog or the
@@ -142,7 +167,7 @@ quality bar. It fits retrospectives about collaboration better than questions of
 **Trade-offs:** PAEI covers organisational functions and loses individual nuance; Belbin covers
 individual behaviour and loses the link to who is accountable for results.
 
-#### Dimension 2: Roles carried by tools
+### Dimension 2: Roles carried by tools
 
 Adizes describes A as a personal style. In a modern team much of A is encoded in the pipeline: a
 change that fails the tests or lacks an approving review cannot merge, whoever wrote it. This is an
@@ -151,11 +176,11 @@ argument rather than a finding, but it has two consequences:
 - A diagnosis of "weak A" may point to a missing *rule in the system*, not to a missing person.
 - When generation of code becomes cheaper, P stops being the scarce role. The bottleneck moves to A
   (verifying what was produced) and E (deciding what is worth producing). See
-  [Process Under AI Agents](../../proc/frameworks/agentic.md) for how process changes around agents.
+  [Process Under AI Agents](../proc/frameworks/agentic.md) for how process changes around agents.
 
 Belbin has no equivalent: its roles are behaviours of people and cannot be delegated to a tool.
 
-#### Dimension 3: Evidence base
+### Dimension 3: Evidence base
 
 **PAEI:** the model rests mainly on Adizes's books and the consulting practice of the Adizes
 Institute. Independent tests are few and sit outside software (Section *How solid is this?*).
@@ -166,7 +191,7 @@ between some roles show weak discriminant validity {% cite aritzeta2007belbin %}
 
 **Trade-offs:** neither model has shown that role composition predicts software team performance.
 For personality composition in general, a 22-year review found no such link
-{% cite soomro2016personality %}; see [MBTI](mbti.md).
+{% cite soomro2016personality %}; see [MBTI](../people/perso/mbti.md).
 
 ---
 
@@ -188,7 +213,7 @@ For personality composition in general, a 22-year review found no such link
 - Hiring, selecting or predicting performance - no evidence supports either model for this
 - Assigning tasks by "type" instead of by skill and interest
 
-![Decision flowchart: select people or predict performance → neither model; otherwise check whether the concern is functions the team must cover (PAEI as a gap checklist) or how individuals behave in team work (Belbin)](image-8.png)
+![Decision flowchart: select people or predict performance → neither model; otherwise check whether the concern is functions the team must cover (PAEI as a gap checklist) or how individuals behave in team work (Belbin)](contrib_paei_flowchart.png)
 
 ---
 

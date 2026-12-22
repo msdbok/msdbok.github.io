@@ -68,12 +68,13 @@ an occupation, not a description of any individual engineer.
 This is the question managers want answered, and where the literature stops helping.
 
 {: .warning }
-**There is no evidence that personality composition predicts how a software team performs.**
-Soomro and colleagues {% cite soomro2016personality %} searched 22 years of literature for this
-link and found no association. Advice to "mix personality types" or pair particular four-letter
-codes is folk practice, not a finding, however often it is taught as one. The same applies to
-type-based prescriptions for communication, task assignment and motivation: plausible, widely
-repeated, untested.
+**No study shows that mixing personality types makes a software team perform better.**
+Soomro and colleagues {% cite soomro2016personality %} reviewed 22 years of software studies: none
+linked personality to team climate, and the case for mixed-type teams rests on one MBTI study that
+reports no effect size. Advice to "mix personality types" or pair particular four-letter codes is
+folk practice, not a finding. The same applies to type-based prescriptions for communication, task
+assignment and motivation: plausible, widely repeated, untested. [Team roles](../teams/roles.md)
+promise the same, with mixed results.
 
 What does predict team performance is a different list:
 
