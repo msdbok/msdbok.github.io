@@ -17,8 +17,8 @@ and the actual spend, it shows how much of the planned work is done and what tha
 Earned value management tracks three curves, in money or in person-hours, the unit a software team
 plans in {% cite anbari2003evm humphreys__associates_basic_2012 pressman2010tracking %}. **Planned value** (PV, or
 BCWS) is the budget of the work scheduled to be done by now. **Earned value** (EV, or BCWP) is the
-budget of the work actually finished by now. **Actual cost** (AC, or ACWP) is what the finished work
-cost.
+budget of the work actually finished by now. **Actual cost** (AC, or ACWP) is what all work done so
+far cost, finished or not.
 
 | Measure | Formula | Below the line means |
 |---|---|---|
@@ -38,7 +38,7 @@ _Six tasks, 21 person-hours over eight weeks, read at week 4._
 
 In this eight-week example, by week 4 the plan called for 16 hours of work (PV), the finished tasks
 were budgeted at 12 (EV), and the team had spent 18 (AC). EV below PV says the project is behind; AC
-above EV says the finished work cost more than its budget. Read PV against AC alone and the project
+above EV says the work done cost more than it earned. Read PV against AC alone and the project
 looks merely a little over plan.
 
 ## 3. Read the two indices together

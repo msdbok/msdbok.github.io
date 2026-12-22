@@ -20,7 +20,7 @@ complete {% cite iso2018req %}; **a named source** who confirms the written form
 and **a way to test it**. If nothing can determine whether the software meets a requirement,
 **remove or revise it**.
 
-![A V, with validation on the way down and verification on the way up](vmodel-vv.svg)
+![A V: acceptance testing validates the stakeholder needs; system, integration and unit testing verify the requirements, architecture and design](vmodel-vv.svg)
 _Stakeholders, then the build._ {% cite nuseibeh2000roadmap %}
 
 ## 2. Traceability

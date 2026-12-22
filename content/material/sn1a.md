@@ -61,8 +61,8 @@ not on that list.
 ## 3. Culture scores a country, never a person
 
 Hofstede's six dimensions come from workplace values aggregated **by country**, scored 0–100,
-and are only meaningful read relatively. France scores 76 on uncertainty avoidance against
-48 for the United States. That predicts that the French half of a team will want the test
+and are only meaningful read relatively. France scores 86 on uncertainty avoidance against
+46 for the United States. That predicts that the French half of a team will want the test
 plan written down. It does not tell you that any particular French engineer does.
 
 Cultural difference bites in five recognisable places: whether a decision needs written

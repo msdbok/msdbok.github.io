@@ -55,7 +55,7 @@ into the publisher's acceptance run: Ana's PDF work (seven weeks), Ivan's cloud 
 citation work (three). The plan starts acceptance in week 8, on Ana's path alone. But Ivan's path is
 only a week shorter: a bad fortnight on cloud sync delays acceptance as surely as one on PDF tuning, and
 Ana finishing early saves nothing while Ivan is late. For example, if two developers
-are each 50/50 to finish by Friday, integration starts on Friday one week in four. Dana's path, less than
+are each 50/50 to finish by Friday, independently of each other, integration starts on Friday one week in four. Dana's path, less than
 half as long, barely matters.
 
 ## 5. What makes it worse, and what to do

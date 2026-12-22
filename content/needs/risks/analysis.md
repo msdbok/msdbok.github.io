@@ -35,7 +35,7 @@ _The $500,000 option was cheaper._ {% cite boehm1991risk %}
 
 It also answers the objection students raise immediately — *"you made those probabilities up."*
 Re-run the comparison at its break-even points: the recommendation flips if the loss falls below
-$13M, if the team reaches 0.065 on its own, or if the review costs more than $1.2M. The question is
+$8.3M, if the team reaches 0.065 on its own, or if the review costs more than $1.2M. The question is
 not *are the numbers right* but **how far wrong would they have to be to change the decision.**
 
 ## 2. Bands need thresholds

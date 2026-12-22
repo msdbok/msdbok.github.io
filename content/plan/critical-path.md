@@ -41,7 +41,7 @@ The passes give each task its float, in weeks:
 | C. Set up EU data centre | 1 | 0 | One spare week, shared with D |
 | D. Cloud sync | 1 | 1 | The week is D's only if C finishes on time |
 | E. Citation styles | 4 | **0** | Dana may slip four weeks, but every week she takes is F's |
-| F. Accessibility review | 4 | **4** | The reviewer's four weeks are his alone |
+| F. Accessibility review | 4 | **4** | The reviewer may slip four weeks, but only if E finishes on time |
 
 The critical path is A–B–G, nine weeks. For example, the vendor's PDF engine arriving a week late moves
 go-live by a week; setting up the data centre a week late moves nothing, but leaves cloud sync no margin.

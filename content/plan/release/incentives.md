@@ -52,7 +52,7 @@ Miranda applies the same logic inside the team: *"No reward will be associated w
 'must have' release since the team members are simply doing their jobs"* {% cite miranda_time_2011 %}.
 Rewards attach to the Should and Could releases and are sized by expected value. A large reward with
 a small chance backfires, because *"the team members might perceive this reward as a lottery they
-are unlikely to win"*; a $5,000 reward on a release with about even odds is worth $2,375
+are unlikely to win"*; a $5,000 reward on a release with a 47.5% chance (0.50 × 0.95, about even odds) is worth $2,375
 {% cite miranda_planning_2002 %}. The lecture adds: tie bonuses to release completion, not
 overtime, and use non-monetary rewards such as training and time off
 {% cite miranda_managing_2014 %}. Motivation itself is on [Motivation](../../people/teams/motivation).

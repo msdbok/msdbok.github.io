@@ -21,14 +21,14 @@ US and France show how far comparable engineering cultures sit apart.
 | **Power Distance (PDI)** | hierarchy and formal approval accepted; juniors defer publicly | 40 | 68 |
 | **Individualism (IDV)** | personal goals and individual credit over group loyalty | 60 | 74 |
 | **Motivation toward achievement (MAS)** | competition and visible success over consensus and balance | 62 | 43 |
-| **Uncertainty Avoidance (UAI)** | rules, specs and formal procedure over learn-as-you-go | 48 | 76 |
+| **Uncertainty Avoidance (UAI)** | rules, specs and formal procedure over learn-as-you-go | 46 | 86 |
 | **Long-term Orientation (LTO)** | deferred payoff — architecture, debt repayment — over quick wins | 50 | 60 |
 | **Indulgence (IVR)** | leisure and expressiveness over restraint and entitlement | 68 | 48 |
 
 Hofstede called the third dimension Masculinity/Femininity; The Culture Factor now calls it
 motivation towards achievement. The dimensions are **complementary lenses**: high UAI with high PDI
 amplifies the preference for formal approval beyond what either predicts alone. Read the scores
-*relatively* — France at 76 on UAI against the US 48 says the French half of a team wants the test
+*relatively* — France at 86 on UAI against the US 46 says the French half of a team wants the test
 plan written down, not that any French engineer does.
 
 ![Hofstede country comparison](image-1.png)
@@ -47,7 +47,7 @@ public dissent is unlikely, add an anonymous channel.
 **Example — a mid-sprint scope change.** A product manager asks a mixed US–French squad to swap two
 stories mid-sprint for a market window. The American engineers start that afternoon; the
 French engineers want an impact assessment and a formal schedule change first, and the sprint
-stalls in an argument about process. France scores 76 on Uncertainty Avoidance against the US 48
+stalls in an argument about process. France scores 86 on Uncertainty Avoidance against the US 46
 and 68 on Power Distance against 40: a change with no written impact and no named approver reads as
 responsiveness to one half of the team and as an unmanaged risk to the other.
 

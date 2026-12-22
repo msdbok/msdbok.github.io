@@ -170,7 +170,7 @@ sets the base and premiums on that, or knowingly accepts less money for a lower-
 
 Inside the team: *"No reward will be associated with delivering the 'must have' release since the
 team members are simply doing their jobs."* {% cite miranda_time_2011 %} Bonuses go to the Should and
-Could releases, sized by expected value: $5,000 at even odds is worth about $2,400. A big reward
+Could releases, sized by expected value: $5,000 on a release with a 47.5% chance, a little under even odds, is worth $2,375. A big reward
 nobody believes in is a lottery {% cite miranda_planning_2002 %}. Tie bonuses to release completion,
 not overtime; training and time off count too.
 
