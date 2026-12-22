@@ -14,6 +14,7 @@ yourself against it, and the case descriptions used in the on-campus sessions.
 - [Study Notes](notes.html) — one page per lecture, summarising what it argued and linking to the handbook page beneath it.
 - [Revision Questions](questions.html) — lecture and reading questions for each area, with no published answers.
 - [Case Materials](cases.html) — system descriptions and assignment briefs for the case sessions.
+- [Student Contributions](contrib.html) — literature contributions by students, published as submitted, with links to the handbook pages they improved.
 
 ## Course books
 

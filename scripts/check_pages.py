@@ -20,11 +20,12 @@ as {% cite %}, and kramdown {: .class } attribute lists. Captions are counted):
     study-notes   800-2200   one lecture summarised for revision (SN)
     question-set  200-2200   revision questions (RQ); the prose rules do not apply
     case          300-1600   a case description or assignment brief
+    contribution  800-5000   a student's original note, published as written (Materials)
     any             >1500    must be split (>3000 for the three Materials types)
 
 Page type is inferred: `index.md` is a hub (topic-hub if it holds a table and links),
 and everything else is a method page. Override per page with `page_type:` in the front
-matter - study-notes, question-set and case must always be declared, since nothing in a
+matter - study-notes, question-set, case and contribution must always be declared, since nothing in a
 page's shape reliably distinguishes them.
 
 Usage:
@@ -55,6 +56,9 @@ BUDGETS = {             # type: (min, max, hard_split)
     'study-notes':  (800, 2200, 3000),   # SN: one lecture, summarised for revision
     'question-set': (200, 2200, 3000),   # RQ: questions, so the prose rules do not apply
     'case':         (300, 1600, 2500),   # a case description or assignment brief
+    # A student's literature contribution, kept as written; its teaching content
+    # lives on a handbook page, so it is judged as a record, not as a method page.
+    'contribution': (800, 5000, 6000),
     # The site index. Wider than a hub because it orients a first-time reader as
     # well as linking, but it is still a front door, not a page that teaches.
     'home':         (300, 700, 1000),

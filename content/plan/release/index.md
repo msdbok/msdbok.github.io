@@ -58,6 +58,7 @@ re-plans it at 50% {% cite miranda_planning_2002 %}.
 | [Prioritising features](prioritisation) | When not everything fits, what goes in first? |
 | [Buffered MoSCoW](moscow) | How many features can a fixed date honestly promise? |
 | [Contracts and incentives](incentives) | Who pays when only part of the release arrives? |
+| [Continuous delivery and release cadence](continuous-delivery) | When do users get deployed code? |
 
 ## How solid is this?
 
